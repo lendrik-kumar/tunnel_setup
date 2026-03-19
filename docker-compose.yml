@@ -1,0 +1,9 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: tunnel_setup_app
+    ports:
+      - "3443:3443"
+    restart: always
